@@ -110,7 +110,7 @@
 		<dependency>
 			<groupId>org.apache.struts</groupId>
 			<artifactId>struts2-core</artifactId>
-			<version>6.12.0</version>
+			<version>7.5.0</version>
 		</dependency>
 
 		<!-- CVE-2020-8840, CVE-2020-9546 style gadget issues (older jackson / xstream) -->
